@@ -1,0 +1,1 @@
+The adapter is a structure that stores data.
