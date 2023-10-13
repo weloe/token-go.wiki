@@ -1,4 +1,6 @@
-Adapter is a structure that stores data, which is the basis for implementing functions, and is implemented by default in token-go as memory storage data.
+The Adapter is a structure used to store data, designed as an interface in order to be compatible with different implementations (different storage methods).If you want to customize the Adapter, you only need to implement the Adapter interface.
+
+In token-go, the default implementation of the adapter is memory storage.
 
 ## Examples
 
@@ -14,7 +16,7 @@ var enforcer *tokenGo.Enforcer
 
 func main() {
 	var err error
-	// use default adapter, the adapter is memory-storage.
+	// use default adapter, the adapter stores data in memory.
 	adapter := tokenGo.NewDefaultAdapter()
 	enforcer, err = tokenGo.NewEnforcer(adapter)
 	// enable logger
