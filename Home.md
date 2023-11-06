@@ -6,6 +6,8 @@ Welcome to the token-go wiki!
 
 [3.-Features](https://github.com/weloe/token-go/wiki/3.-Features)
 
+[3.1.-TokenConfig](https://github.com/weloe/token-go/wiki/3.1.-TokenConfig)
+
 [4.-Enforcer](https://github.com/weloe/token-go/wiki/4.-Enforcer)
 
 [5.-Adapter](https://github.com/weloe/token-go/wiki/5.-Adapter)
