@@ -12,7 +12,7 @@ Welcome to the token-go wiki!
 
 [5.-Adapter](https://github.com/weloe/token-go/wiki/5.-Adapter)
 
-[6.-Watcher](https://github.com/weloe/token-go/wiki/6.-Watcher)
+[6.-Watcher\UpdatableWatcher](https://github.com/weloe/token-go/wiki/6.-Watcher%5CUpdatableWatcher)
 
 [7.-Context](https://github.com/weloe/token-go/wiki/7.-Context)
 
